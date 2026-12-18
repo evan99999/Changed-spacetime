@@ -7,5 +7,6 @@ var $plugins =
 {"name":"AutoSaveAfterEvent","status":true,"description":"自動存檔插件 - 自動保存目前正在遊玩的存檔槽","parameters":{}},
 {"name":"VampireDrain","status":true,"description":"吸血插件 - 攻擊造成傷害後依比例恢復HP","parameters":{}},
 {"name":"EnemyHpBar","status":true,"description":"敵人血量條顯示","parameters":{}},
-{"name":"CoopSimpleDock","status":true,"description":"獨立聯機模式對話框插件（隨開關1449顯示/消失，無複雜外觀）","parameters":{"CoopSwitchId":"1449","MaxPlayers":"4"}}
+{"name":"CoopSimpleDock","status":true,"description":"獨立聯機模式對話框插件（隨開關1449顯示/消失，無複雜外觀）","parameters":{"CoopSwitchId":"1449","MaxPlayers":"4"}},
+{"name":"ARPG_Simulator","status":true,"description":"[v1.9.8] 動作RPG模擬器 - 新增地面魔法陣右鍵/取消鍵/取消按鈕支援\r\n•","parameters":{"--- 基礎戰鬥設定 ---\r":"•","AttackAnimId\r":"1\r","EnemyDefaultAnimId\r":"1\r","BaseDamage\r":"25\r","DefaultCritRate\r":"20\r","CritMultiplier\r":"1.5\r","CritBgImage\r":"•","--- RO ASPD 攻速系統 ---\r":"•","MaxASPD\r":"193\r","UnarmedASPD\r":"160\r","DefaultWeaponASPD\r":"150\r","AgiAsdpWeight\r":"0.20\r","DexAsdpWeight\r":"0.05\r","DexParamSource\r":"luk\r","MaxBonusRange\r":"5\r","--- HUD 與虛擬控制設定 ---\r":"•","ShowPlayerHud\r":"true\r","ShowAttackZonePreview\r":"true\r","ShowVirtualControls\r":"true\r","PcAttackKeyCode\r":"70\r","SkillCooldownFrames\r":"60\r","Slot1Type\r":"skill\r","Slot1Id\r":"3\r","Slot2Type\r":"skill\r","Slot2Id\r":"4\r","Slot3Type\r":"item\r","Slot3Id\r":"1\r","Slot4Type\r":"item\r","Slot4Id\r":"2\r","--- 視覺表現微調 ---\r":"•","FlashDuration\r":"12\r","DamageFontSize\r":"24\r","HpBarWidth\r":"48\r","HpBarHeight\r":"6\r"}}
 ];
